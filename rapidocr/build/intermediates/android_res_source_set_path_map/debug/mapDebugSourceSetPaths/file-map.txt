@@ -1,0 +1,9 @@
+com.benjaminwan.ocrlibrary.rapidocr-pngs-0 D:\_androidStudioProjects\OcrReader\rapidocr\build\generated\res\pngs\debug
+com.benjaminwan.ocrlibrary.rapidocr-updated_navigation_xml-1 D:\_androidStudioProjects\OcrReader\rapidocr\build\generated\updated_navigation_xml\debug
+com.benjaminwan.ocrlibrary.rapidocr-mergeDebugResources-2 D:\_androidStudioProjects\OcrReader\rapidocr\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.benjaminwan.ocrlibrary.rapidocr-mergeDebugResources-3 D:\_androidStudioProjects\OcrReader\rapidocr\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.benjaminwan.ocrlibrary.rapidocr-debug-4 D:\_androidStudioProjects\OcrReader\rapidocr\build\intermediates\merged_res\debug\mergeDebugResources
+com.benjaminwan.ocrlibrary.rapidocr-debug-5 D:\_androidStudioProjects\OcrReader\rapidocr\build\intermediates\packaged_res\debug\packageDebugResources
+com.benjaminwan.ocrlibrary.rapidocr-debug-6 D:\_androidStudioProjects\OcrReader\rapidocr\src\debug\res
+com.benjaminwan.ocrlibrary.rapidocr-main-7 D:\_androidStudioProjects\OcrReader\rapidocr\src\main\res
+gradleHome-0 C:\Users\rdrimandojr\.gradle
