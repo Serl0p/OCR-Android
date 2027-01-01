@@ -29,7 +29,9 @@ jobs:
 
       - name: Prepare Android SDK
         run: |
-          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37" "build-tools;36.0.0"
+          if [[ ! -f "$ANDROID_HOME/platforms/android-37.0/android.jar" || ! -x "$ANDROID_HOME/build-tools/36.0.0/apksigner" ]]; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.0" "build-tools;36.0.0"
+          fi
 
       - name: Build from source and run JVM tests
         run: |
@@ -52,7 +54,7 @@ jobs:
             sha256sum "$apk"
             "$tools/aapt" dump permissions "$apk"
             echo '~~~'
-          } >> "$GITHUB_STEP_SUMMARY"
+          } | tee -a "$GITHUB_STEP_SUMMARY"
           echo "APK=$apk" >> "$GITHUB_ENV"
 
       - name: Upload installable APK
